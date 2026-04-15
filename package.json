@@ -1,0 +1,9 @@
+{
+  "name": "helloworld",
+  "version": "1.0.0",
+  "description": "Simple Hello World in Node.js",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
